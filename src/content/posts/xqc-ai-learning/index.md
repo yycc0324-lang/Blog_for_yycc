@@ -6,7 +6,7 @@ description: "xQc 为了把游戏里的地毯弄好看，跑去读视差映射�
 tags: [随笔, AI, xQc, 学习]
 category: 日常
 lang: zh_CN
-draft: true
+draft: false
 ---
 
 这些天我总想起 xQc 的那块地毯。
