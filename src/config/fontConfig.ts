@@ -51,25 +51,26 @@ export const fontConfig: FontConfig = withUserConfig("font", {
 	fontFamilies: [
 		// ---------------------------------------------------------------------
 		// 1. 正文字体（现代几何圆润西文字体 Outfit，与 M3E 大圆角及悠哉圆体绝配）
+		// 字体文件从 @fontsource/outfit 的本地 woff2 复制而来，开发与构建都不依赖远程 CDN。
 		// ---------------------------------------------------------------------
 		{
 			id: "outfit-body",
 			family: "Outfit",
 			role: "body",
-			source: "fontsource",
+			source: "local",
 			variants: [
 				{
-					file: "@fontsource/outfit/400.css",
+					file: "src/assets/fonts/Outfit-Regular.woff2",
 					weight: 400,
 					style: "normal",
 				},
 				{
-					file: "@fontsource/outfit/500.css",
+					file: "src/assets/fonts/Outfit-Medium.woff2",
 					weight: 500,
 					style: "normal",
 				},
 				{
-					file: "@fontsource/outfit/700.css",
+					file: "src/assets/fonts/Outfit-Bold.woff2",
 					weight: 700,
 					style: "normal",
 				},
@@ -101,20 +102,21 @@ export const fontConfig: FontConfig = withUserConfig("font", {
 
 		// ---------------------------------------------------------------------
 		// 3. 代码等宽字体（渲染代码块与终端文本，对应 CSS 变量 --font-mono）
+		// 同样使用 @fontsource-variable/jetbrains-mono 的本地 woff2，不从 CDN 拉取。
 		// ---------------------------------------------------------------------
 		{
 			id: "jetbrains-mono",
 			family: "JetBrains Mono",
 			role: "mono",
-			source: "fontsource",
+			source: "local",
 			variants: [
 				{
-					file: "@fontsource-variable/jetbrains-mono/index.css",
+					file: "src/assets/fonts/JetBrainsMono-Variable.woff2",
 					weight: "100 800",
 					style: "normal",
 				},
 				{
-					file: "@fontsource-variable/jetbrains-mono/wght-italic.css",
+					file: "src/assets/fonts/JetBrainsMono-Italic-Variable.woff2",
 					weight: "100 800",
 					style: "italic",
 				},
